@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOVESHOES.ASTANA — Женская обувь и аксессуары в Астане</title>
+  <meta name="description" content="Магазин женской обуви в Астане. Официальный представитель Scanndi Finland. Производство Италия, Турция, Испания. Kaspi рассрочка. Бесплатная доставка по Казахстану.">
+  <meta property="og:title" content="LOVESHOES.ASTANA — Женская обувь">
+  <meta property="og:description" content="Качественная обувь без лишних деталей. Доставка по всему Казахстану.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#0a0a0a',
+              dark: '#141414',
+              card: '#1a1a1a',
+              border: '#2a2a2a',
+              muted: '#6b6b6b',
+              light: '#a3a3a3',
+              accent: '#c9a96e',
+              accentHover: '#d4b87e',
+              white: '#f5f5f5',
+              whatsapp: '#25D366',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+    .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="bg-brand-black text-brand-white antialiased">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-brand-black/70 backdrop-blur-xl border-b border-brand-border">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#" class="text-lg font-semibold tracking-[0.2em] uppercase">Loveshoes</a>
+      <nav class="hidden md:flex gap-8">
+        <a href="#catalog" class="text-sm text-brand-light hover:text-brand-white tracking-wide uppercase transition-colors">Каталог</a>
+        <a href="#about" class="text-sm text-brand-light hover:text-brand-white tracking-wide uppercase transition-colors">О нас</a>
+        <a href="#contacts" class="text-sm text-brand-light hover:text-brand-white tracking-wide uppercase transition-colors">Контакты</a>
+      </nav>
+      <button id="burger" class="md:hidden w-8 h-8 flex flex-col justify-center gap-1.5" aria-label="Меню">
+        <span class="block w-6 h-px bg-brand-white transition-all duration-300 origin-center" id="burger-top"></span>
+        <span class="block w-6 h-px bg-brand-white transition-all duration-300" id="burger-mid"></span>
+        <span class="block w-6 h-px bg-brand-white transition-all duration-300 origin-center" id="burger-bot"></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden bg-brand-black/95 backdrop-blur-xl border-b border-brand-border">
+      <nav class="flex flex-col items-center gap-6 py-8">
+        <a href="#catalog" class="text-sm text-brand-light hover:text-brand-white tracking-wide uppercase transition-colors mobile-link">Каталог</a>
+        <a href="#about" class="text-sm text-brand-light hover:text-brand-white tracking-wide uppercase transition-colors mobile-link">О нас</a>
+        <a href="#contacts" class="text-sm text-brand-light hover:text-brand-white tracking-wide uppercase transition-colors mobile-link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="min-h-screen flex items-center justify-center px-5 pt-16 relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-brand-dark via-brand-black to-brand-black"></div>
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-brand-accent/5 rounded-full blur-3xl"></div>
+    <div class="relative text-center max-w-2xl fade-in">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-light tracking-wide uppercase leading-tight mb-6">Качественная обувь<br>без лишних деталей</h1>
+      <p class="text-brand-light text-base sm:text-lg mb-10 font-light">Официальный представитель Scanndi Finland в&nbsp;Казахстане</p>
+      <a href="#catalog" class="inline-block bg-brand-accent hover:bg-brand-accentHover text-brand-black text-sm font-medium tracking-widest uppercase px-10 py-4 transition-colors">Смотреть каталог</a>
+    </div>
+  </section>
+
+  <!-- Advantages -->
+  <section class="py-20 md:py-28 px-5">
+    <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+      <!-- 1 -->
+      <div class="fade-in text-center p-6">
+        <div class="w-12 h-12 mx-auto mb-5 flex items-center justify-center">
+          <svg class="w-8 h-8 text-brand-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5a17.92 17.92 0 0 1-8.716-2.247m0 0A8.966 8.966 0 0 1 3 12c0-1.264.26-2.467.729-3.56"/></svg>
+        </div>
+        <h3 class="text-xs tracking-widest uppercase text-brand-white mb-2 font-medium">Производство</h3>
+        <p class="text-brand-muted text-sm font-light leading-relaxed">Италия, Турция, Испания</p>
+      </div>
+      <!-- 2 -->
+      <div class="fade-in text-center p-6">
+        <div class="w-12 h-12 mx-auto mb-5 flex items-center justify-center">
+          <svg class="w-8 h-8 text-brand-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Z"/></svg>
+        </div>
+        <h3 class="text-xs tracking-widest uppercase text-brand-white mb-2 font-medium">Рассрочка</h3>
+        <p class="text-brand-muted text-sm font-light leading-relaxed">Kaspi Red, Halyk Рассрочка</p>
+      </div>
+      <!-- 3 -->
+      <div class="fade-in text-center p-6">
+        <div class="w-12 h-12 mx-auto mb-5 flex items-center justify-center">
+          <svg class="w-8 h-8 text-brand-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/></svg>
+        </div>
+        <h3 class="text-xs tracking-widest uppercase text-brand-white mb-2 font-medium">Доставка</h3>
+        <p class="text-brand-muted text-sm font-light leading-relaxed">Бесплатно по всему Казахстану</p>
+      </div>
+      <!-- 4 -->
+      <div class="fade-in text-center p-6">
+        <div class="w-12 h-12 mx-auto mb-5 flex items-center justify-center">
+          <svg class="w-8 h-8 text-brand-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15a2.25 2.25 0 0 1 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25ZM6.75 12h.008v.008H6.75V12Zm0 3h.008v.008H6.75V15Zm0 3h.008v.008H6.75V18Z"/></svg>
+        </div>
+        <h3 class="text-xs tracking-widest uppercase text-brand-white mb-2 font-medium">Гарантия</h3>
+        <p class="text-brand-muted text-sm font-light leading-relaxed">Фискальный чек к каждому заказу</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <section id="catalog" class="py-20 md:py-28 px-5">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-light tracking-widest uppercase text-center mb-12 fade-in">Каталог</h2>
+      <!-- Tabs -->
+      <div class="flex flex-wrap justify-center gap-3 mb-10 fade-in" id="filter-tabs">
+        <button class="tab-btn active text-xs tracking-widest uppercase px-5 py-2.5 border border-brand-accent text-brand-accent transition-colors" data-category="all">Все</button>
+        <button class="tab-btn text-xs tracking-widest uppercase px-5 py-2.5 border border-brand-border text-brand-muted hover:text-brand-light hover:border-brand-muted transition-colors" data-category="Туфли">Туфли</button>
+        <button class="tab-btn text-xs tracking-widest uppercase px-5 py-2.5 border border-brand-border text-brand-muted hover:text-brand-light hover:border-brand-muted transition-colors" data-category="Ботильоны">Ботильоны</button>
+        <button class="tab-btn text-xs tracking-widest uppercase px-5 py-2.5 border border-brand-border text-brand-muted hover:text-brand-light hover:border-brand-muted transition-colors" data-category="Сапоги">Сапоги</button>
+        <button class="tab-btn text-xs tracking-widest uppercase px-5 py-2.5 border border-brand-border text-brand-muted hover:text-brand-light hover:border-brand-muted transition-colors" data-category="Сумки">Сумки</button>
+      </div>
+      <!-- Product grid -->
+      <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6"></div>
+    </div>
+  </section>
+
+  <!-- How to order -->
+  <section class="py-20 md:py-28 px-5 bg-brand-dark">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-light tracking-widest uppercase text-center mb-16 fade-in">Как заказать</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-6">
+        <div class="fade-in text-center relative">
+          <div class="w-12 h-12 mx-auto mb-5 rounded-full border border-brand-accent flex items-center justify-center text-brand-accent text-sm font-medium">1</div>
+          <p class="text-sm text-brand-light font-light leading-relaxed">Выберите товар в&nbsp;каталоге</p>
+        </div>
+        <div class="fade-in text-center relative">
+          <div class="w-12 h-12 mx-auto mb-5 rounded-full border border-brand-accent flex items-center justify-center text-brand-accent text-sm font-medium">2</div>
+          <p class="text-sm text-brand-light font-light leading-relaxed">Нажмите «Заказать» — откроется WhatsApp</p>
+        </div>
+        <div class="fade-in text-center relative">
+          <div class="w-12 h-12 mx-auto mb-5 rounded-full border border-brand-accent flex items-center justify-center text-brand-accent text-sm font-medium">3</div>
+          <p class="text-sm text-brand-light font-light leading-relaxed">Оплатите через Kaspi перевод или&nbsp;рассрочку</p>
+        </div>
+        <div class="fade-in text-center relative">
+          <div class="w-12 h-12 mx-auto mb-5 rounded-full border border-brand-accent flex items-center justify-center text-brand-accent text-sm font-medium">4</div>
+          <p class="text-sm text-brand-light font-light leading-relaxed">Получите доставку курьером или&nbsp;Казпочтой</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 md:py-28 px-5">
+    <div class="max-w-3xl mx-auto text-center fade-in">
+      <h2 class="text-2xl md:text-3xl font-light tracking-widest uppercase mb-8">О магазине</h2>
+      <p class="text-brand-light text-base md:text-lg font-light leading-relaxed">LOVESHOES — магазин женской обуви и&nbsp;аксессуаров в&nbsp;Астане. Работаем с&nbsp;2018&nbsp;года. Официальный представитель Scanndi&nbsp;Finland. 63&nbsp;000+ подписчиков в&nbsp;Instagram.</p>
+    </div>
+  </section>
+
+  <!-- Contacts -->
+  <section id="contacts" class="py-20 md:py-28 px-5 bg-brand-dark">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-light tracking-widest uppercase text-center mb-14 fade-in">Контакты</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+        <!-- Store 1 -->
+        <div class="fade-in bg-brand-card border border-brand-border p-8 rounded">
+          <h3 class="text-sm tracking-widest uppercase font-medium mb-3">ТРЦ Азия Парк</h3>
+          <p class="text-brand-muted text-sm mb-1 font-light">2 этаж — пр. Кабанбай батыра 21</p>
+          <p class="text-brand-muted text-sm mb-5 font-light">10:00–22:00, без выходных</p>
+          <a href="https://2gis.kz/astana/search/%D0%A2%D0%A0%D0%A6%20%D0%90%D0%B7%D0%B8%D1%8F%20%D0%9F%D0%B0%D1%80%D0%BA" target="_blank" rel="noopener" class="text-brand-accent text-sm hover:text-brand-accentHover transition-colors font-light">Открыть в 2GIS &rarr;</a>
+        </div>
+        <!-- Store 2 -->
+        <div class="fade-in bg-brand-card border border-brand-border p-8 rounded">
+          <h3 class="text-sm tracking-widest uppercase font-medium mb-3">ТРЦ Сарыарка</h3>
+          <p class="text-brand-muted text-sm mb-1 font-light">1 этаж — пр. Туран 24</p>
+          <p class="text-brand-muted text-sm mb-5 font-light">10:00–22:00, без выходных</p>
+          <a href="https://2gis.kz/astana/search/%D0%A2%D0%A0%D0%A6%20%D0%A1%D0%B0%D1%80%D1%8B%D0%B0%D1%80%D0%BA%D0%B0" target="_blank" rel="noopener" class="text-brand-accent text-sm hover:text-brand-accentHover transition-colors font-light">Открыть в 2GIS &rarr;</a>
+        </div>
+      </div>
+      <!-- CTA buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in">
+        <a href="https://wa.me/77001234567" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-3 bg-brand-whatsapp hover:bg-green-500 text-white text-sm font-medium tracking-wide px-8 py-4 rounded transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          Написать в WhatsApp
+        </a>
+        <a href="https://www.instagram.com/loveshoes.astana/" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-3 border border-brand-border hover:border-brand-muted text-brand-light hover:text-brand-white text-sm font-medium tracking-wide px-8 py-4 rounded transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069ZM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0Zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881Z"/></svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 px-5 border-t border-brand-border">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-brand-muted text-xs tracking-wide">&copy; 2025 LOVESHOES.ASTANA</p>
+      <div class="flex gap-6">
+        <a href="https://www.instagram.com/loveshoes.astana/" target="_blank" rel="noopener" class="text-brand-muted hover:text-brand-light text-xs tracking-wide uppercase transition-colors">Instagram</a>
+        <a href="https://wa.me/77001234567" target="_blank" rel="noopener" class="text-brand-muted hover:text-brand-light text-xs tracking-wide uppercase transition-colors">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/77001234567" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-brand-whatsapp hover:bg-green-500 rounded-full flex items-center justify-center shadow-lg shadow-green-900/30 transition-colors" aria-label="WhatsApp">
+    <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <script>
+    // === Product Data ===
+    const products = [
+      { id: 1, name: "Ботильоны Scanndi Finland BK-201", price: 54900, category: "Ботильоны" },
+      { id: 2, name: "Туфли-лодочки Rosario Black", price: 38900, category: "Туфли" },
+      { id: 3, name: "Полусапоги Italia Comfort", price: 62900, category: "Сапоги" },
+      { id: 4, name: "Сумка-клатч Evening Gold", price: 28900, category: "Сумки" },
+      { id: 5, name: "Туфли Kitten Heel Nude", price: 34900, category: "Туфли" },
+      { id: 6, name: "Ботильоны Chelsea Espresso", price: 49900, category: "Ботильоны" },
+      { id: 7, name: "Сапоги Scanndi Winter Pro", price: 78900, category: "Сапоги" },
+      { id: 8, name: "Сумка Tote Caramel", price: 32900, category: "Сумки" },
+      { id: 9, name: "Туфли Mary Jane Patent", price: 41900, category: "Туфли" },
+      { id: 10, name: "Ботильоны Ankle Zip Nero", price: 47900, category: "Ботильоны" }
+    ];
+
+    const PHONE = "77001234567";
+
+    function formatPrice(n) {
+      return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " ₸";
+    }
+
+    function waLink(name, price) {
+      const text = encodeURIComponent(`Здравствуйте! Хочу заказать: ${name} — ${formatPrice(price)}`);
+      return `https://wa.me/${PHONE}?text=${text}`;
+    }
+
+    // Gradient palettes for placeholder images
+    const gradients = [
+      "from-stone-800 to-stone-900",
+      "from-zinc-800 to-neutral-900",
+      "from-neutral-800 to-stone-900",
+      "from-stone-700 to-zinc-900",
+      "from-zinc-700 to-stone-900",
+    ];
+
+    function renderProducts(filter) {
+      const grid = document.getElementById("product-grid");
+      const filtered = filter === "all" ? products : products.filter(p => p.category === filter);
+      grid.innerHTML = filtered.map((p, i) => `
+        <div class="group" data-category="${p.category}">
+          <div class="aspect-[3/4] bg-gradient-to-br ${gradients[i % gradients.length]} rounded mb-3 flex items-center justify-center p-4 overflow-hidden relative">
+            <span class="text-brand-muted text-xs text-center tracking-wide uppercase font-light leading-relaxed">${p.name}</span>
+          </div>
+          <h3 class="text-sm font-light leading-snug mb-1.5 group-hover:text-brand-accent transition-colors">${p.name}</h3>
+          <p class="text-brand-accent text-sm font-medium mb-3">${formatPrice(p.price)}</p>
+          <a href="${waLink(p.name, p.price)}" target="_blank" rel="noopener"
+             class="block text-center text-xs tracking-widest uppercase border border-brand-border hover:border-brand-accent hover:text-brand-accent text-brand-light py-2.5 transition-colors">
+            Заказать
+          </a>
+        </div>
+      `).join("");
+    }
+
+    // Initial render
+    renderProducts("all");
+
+    // Filter tabs
+    document.getElementById("filter-tabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll(".tab-btn").forEach(b => {
+        b.classList.remove("active", "border-brand-accent", "text-brand-accent");
+        b.classList.add("border-brand-border", "text-brand-muted");
+      });
+      btn.classList.add("active", "border-brand-accent", "text-brand-accent");
+      btn.classList.remove("border-brand-border", "text-brand-muted");
+      renderProducts(btn.dataset.category);
+    });
+
+    // === Burger menu ===
+    const burger = document.getElementById("burger");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const burgerTop = document.getElementById("burger-top");
+    const burgerMid = document.getElementById("burger-mid");
+    const burgerBot = document.getElementById("burger-bot");
+    let menuOpen = false;
+
+    burger.addEventListener("click", () => {
+      menuOpen = !menuOpen;
+      mobileMenu.classList.toggle("hidden", !menuOpen);
+      if (menuOpen) {
+        burgerTop.style.transform = "rotate(45deg) translateY(4px)";
+        burgerMid.style.opacity = "0";
+        burgerBot.style.transform = "rotate(-45deg) translateY(-4px)";
+      } else {
+        burgerTop.style.transform = "";
+        burgerMid.style.opacity = "";
+        burgerBot.style.transform = "";
+      }
+    });
+
+    document.querySelectorAll(".mobile-link").forEach(link => {
+      link.addEventListener("click", () => {
+        menuOpen = false;
+        mobileMenu.classList.add("hidden");
+        burgerTop.style.transform = "";
+        burgerMid.style.opacity = "";
+        burgerBot.style.transform = "";
+      });
+    });
+
+    // === Fade-in on scroll ===
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll(".fade-in").forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
